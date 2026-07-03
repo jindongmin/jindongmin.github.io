@@ -13,7 +13,6 @@ image:
 
 <details>
   <summary><b>Microbe</b></summary>
-  <div>
   <p><b><i>Akkermansia muciniphila</i></b><br>
   <a href="https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0016876">
     The Genome of Akkermansia muciniphila.</a><br>
@@ -21,7 +20,7 @@ image:
     A protein improves metabolism in obese and diabetic mice.</a><br>
   <a href="https://link.springer.com/article/10.1186/s12864-017-4195-3">
     Genome sequencing of 39 Akkermansia muciniphila isolates in mammalian gut microbiotas.</a><br> 
-  <a href="10.1016/j.chom.2026.04.019">
+  <a href="https://www.sciencedirect.com/science/article/abs/pii/S1931312826001757">
     Epigenetic phase variation in the gut microbiome enhances bacterial adaptation.
   </a></p>
 
@@ -42,7 +41,7 @@ image:
   </a></p>
 
   <p><b><i>Bacteroides fragilis</i></b><br>
-  <a href="10.1016/j.cell.2009.02.041"> O-glycosylation system.</a>
+  <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2772059/"> O-glycosylation system.</a>
   </p>
 
   <p><b><i>Bacteroides thetaiotaomicron</i></b><br>
@@ -52,7 +51,6 @@ image:
   </a><br>
   Thiamine (VB1) biosynthesis protein ThiC in <i>Bacteroides thetaiotaomicron</i> contains an inverton that introduces a premature stop codon when inverted. This species has the capacity to biosynthesize thiamine at a large energetic cost. This work showed that at human intestinal thiamine concentrations (0.02–2 μM), strains with inverted inverton were more fit than prototrophic strains. However, thiamine availability does not promote rapid thiC inversion flipping, suggesting stochastic dynamics. It fits a <a href="https://royalsocietypublishing.org/rspb/article-abstract/276/1669/2963/72811/Bet-hedging-as-an-evolutionary-game-the-trade-off?redirectedFrom=fulltext">bet-hedging</a> model.</p>
 
-  
   <p><b><i>Bordetella</i></b><br>
   <a href="https://www.science.org/doi/10.1126/science.adz2737">
     Bacteria deliver a microtubule-binding protein into mammalian cells to promote colonization.
@@ -60,7 +58,7 @@ image:
 
   <p><b><i>Clostridioides difficile</i></b><br>
   <a href="https://journals.asm.org/doi/full/10.1128/jb.00374-25">
-    Enterococcus faecalis modulates phase variation in Clostridioides difficile
+    Enterococcus faecalis modulates phase variation in Clostridioides difficile.
   </a></p>
 
   <p><b><i>Clostridium symbiosum</i></b><br>
@@ -112,7 +110,6 @@ image:
   </a>from <a href="https://www.kosticlab.org/">Kostic Lab</a><br>
   Scheiman et al. 2019 provides an example of a host-microbiome metabolic feedback loop linking exercise-induced lactate to microbial propionate production and endurance performance. It illustrates how exercise shapes the gut microbiome.</p>
 
-  </div>
 </details>
 
 <details>
