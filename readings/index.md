@@ -60,10 +60,8 @@ image:
 
   <p><b><i>Clostridioides difficile</i></b><br>
   <a href="https://journals.asm.org/doi/full/10.1128/jb.00374-25">
-    <i>Enterococcus faecalis<i> modulates phase variation in <i>Clostridioides difficile<i>
+    Enterococcus faecalis modulates phase variation in Clostridioides difficile
   </a></p>
-
-
 
   <p><b><i>Clostridium symbiosum</i></b><br>
   <a href="https://doi.org/10.1016/j.chom.2026.03.001">
