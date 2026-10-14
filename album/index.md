@@ -12,6 +12,13 @@ image:
 </center>
 
 ## Posters
+
+<figure style="text-align: center;">
+  <iframe src="/assets/pdf/MicrobesAsTheraputics2026_poster_dongminjin.pdf" width="600" height="800" style="border: none;"></iframe>
+	<figcaption><a href="https://www.grc.org/microbes-as-therapeutics-conference/2026/">GRC Microbes as Therapeutics (August 2-7, 2026)</a>, Lewiston, Maine
+	</figcaption>
+</figure>
+
 <figure style="text-align: center;">
   <iframe src="/assets/pdf/cshl2024.pdf" width="600" height="800" style="border: none;"></iframe>
 	<figcaption><a href="https://meetings.cshl.edu/meetings.aspx?meet=GENOME&year=24">Biology of Genomes (May 7-11, 2024)</a>, Cold Spring Harbor, NY
