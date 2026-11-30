@@ -14,7 +14,9 @@ image:
 
 ## Journal Articles
 
-- Airway host-microbe interactions in lung cancer and chronic obstructive pulmonary disease. In preparation
+- Darawshy, F., Tsay, J. C. J., Sanchez, E., **Jin, D. M.**, Kim, Y., Li, Q., ... & Segal, L. N. (2026). [Lower airway microbiome transcriptional and metabolic activities influence responsiveness to immunotherapy in NSCLC.] (https://doi.org/10.1158/2326-6066.CIR-26-0433) Cancer Immunology Research, OF1-OF20.
+
+- **Jin, D. M.**, Darawshy, F., Tsay, J. C. J., Sulaiman, I., Chung, M., Bonneau, R., Wang, Z., Ghedin, E., & Segal, L. N. (2026) [Oral commensals are key mediators of shared airway host–microbe interactions in lung cancer and chronic obstructive pulmonary disease.] (https://doi.org/10.1093/ismehm/aazag013) ISME Host Microbe, 1(1), aazag013
 
 - **Jin, D. M.**, Morton, J., & Bonneau, R. (2024). [Meta-analysis of the human gut microbiome uncovers shared and distinct microbial signatures between diseases.](https://journals.asm.org/doi/10.1128/msystems.00295-24) mSystems, 9:e00295-24.
 
@@ -31,6 +33,7 @@ image:
 - Dong, X., Jiang, X., Kuang, G., Wang, Q., Zhong, M., **Jin, D.**, & Hu, J. (2017). [Genetic control of flowering time in woody plants: roses as an emerging model.](https://www.sciencedirect.com/science/article/pii/S2468265916300762) Plant diversity, 39(2), 104-110.
 
 ## Preprints
+- Hernandez, S. G., Uppal, S., **Jin, D. M.**, Landers, A. A., Ennis, N., Sprockett, D. D., & Moeller, A. H. (2026). [Community-wide adaptive evolution of gut bacteria during dietary transitions.] (https://doi.org/10.64898/2026.10.01.755998) bioRxiv, 2026-10.
 
 - **Jin, D. M.**, Morton, J., & Bonneau, R. (2024).[Meta-analysis of the human gut microbiome uncovers shared and distinct microbial signatures between diseases.](https://www.biorxiv.org/content/10.1101/2024.02.27.582333v1) bioRxiv, 2024-02.
 
